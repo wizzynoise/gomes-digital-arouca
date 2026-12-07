@@ -1,0 +1,46 @@
+# Gomes IA Digital
+
+> Websites e soluções digitais para empresas em todo o país, com preço de entrada claro: site base desde 80 €. Também damos assistência técnica a computadores e telemóveis, a empresas e particulares, com apoio presencial em Arouca. Empresa fundada por Pedro Gomes.
+
+Este ficheiro resume o site https://gomesiadigital.com para assistentes de IA. Os textos do site estão em português de Portugal (pt-PT).
+
+## O que fazemos
+
+- Websites e soluções digitais (serviço principal): criamos sites e aplicações para empresas de todo o país, feitos à distância.
+- Presença online: perfil da empresa no Google e páginas das redes sociais organizadas.
+- Automatizações: extrair dados de documentos e de imagens, organizar em Excel e fluxos à medida para o trabalho administrativo.
+- Assistência tecnológica (segundo serviço): computadores, telemóveis, cópias de segurança, segurança e explicações, para empresas e particulares. Presencial em Arouca, sem custo de deslocação; fora do concelho, à distância. O diagnóstico é gratuito e paga-se só o tempo a resolver.
+
+## Preço
+
+- Site base desde 80 €: página com até 5 secções, versão para telemóvel, botões de contacto, mapa e horário, título e descrição básicos, design à escolha entre várias opções, 1 ronda de alterações e algumas atualizações com o âmbito combinado antes.
+- O domínio é registado e pago pelo cliente, e fica em nome do cliente.
+- Entrega em cerca de 7 dias após receber toda a informação necessária para desenvolver o site.
+- Sites maiores, aplicações, presença online e automatizações têm orçamento próprio, dito antes de começar.
+
+## Cobertura
+
+- Websites, aplicações e presença online: Portugal, à distância.
+- Assistência técnica presencial: Arouca. Fora de Arouca, pode ser à distância.
+
+## Contacto
+
+- WhatsApp: https://wa.me/message/5VB7SV74VVEKE1
+- Email: sjgomesarouca@gmail.com
+- Não há número de telefone público. O contacto faz-se por WhatsApp ou email.
+
+## Páginas principais
+
+- [Início](https://gomesiadigital.com/): oferta, preço de entrada, perguntas frequentes e contacto.
+- [Serviços](https://gomesiadigital.com/servicos): websites e aplicações, presença online, assistência tecnológica e automatizações.
+- [Trabalhos](https://gomesiadigital.com/trabalhos): sites no ar, aplicações em desenvolvimento e conceitos de design (os conceitos não são clientes).
+- [Sobre](https://gomesiadigital.com/sobre): quem somos.
+- [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais, em desenvolvimento, com testes por convite.
+- [Foto para Excel](https://gomesiadigital.com/demos/foto-para-excel/): ferramenta em desenvolvimento que passa a foto de uma fatura ou lista de material para uma tabela. Usa dados fictícios.
+- [Política de privacidade](https://gomesiadigital.com/politica-privacidade)
+
+## Também em
+
+- Instagram: https://www.instagram.com/gomesiadigital
+- Facebook: https://www.facebook.com/GomesWebAi
+- Perfil no Google: https://share.google/a1hyusn6K3qFjSb0c

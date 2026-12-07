@@ -1,6 +1,6 @@
 # Gomes IA Digital Arouca
 
-Website for **Gomes IA Digital**, Pedro Gomes, based in Arouca, Portugal. Visible copy is European Portuguese. The main offer is a simple business website. In-person technology help is a separate, local service.
+Website for **Gomes IA Digital**, Pedro Gomes, based in Arouca, Portugal. Visible copy is European Portuguese, in the company voice ("nós"). The main offer is websites and digital solutions for businesses across Portugal, with a base site from 80 €. Practical technology help (PCs and phones, for businesses and individuals) is the second offer, delivered in person in Arouca. Arouca never appears in the homepage headline, H1 or title.
 
 ## Stack
 
@@ -10,7 +10,17 @@ Static HTML pages, with styles and scripts in each file. No database, no build s
 
 The only public email on the site is `sjgomesarouca@gmail.com`. Do not add any other address.
 
-Every WhatsApp control is a link to `https://wa.me/message/5VB7SV74VVEKE1` with `target="_blank"`. Do not add a `?text=` query: it breaks this short link. The homepage contact form still opens the visitor's email app with a message to `sjgomesarouca@gmail.com`. The phone number is not in the repository. Cloudflare Web Analytics (cookieless) is loaded on each HTML page.
+Every WhatsApp control is a link to `https://wa.me/message/5VB7SV74VVEKE1` with `target="_blank"`. Do not add a `?text=` query: it breaks this short link. The homepage contact form only opens the visitor's email app with a prepared message to `sjgomesarouca@gmail.com` (button: "Abrir o email com o pedido"). It sends nothing to a server. After the click it shows a neutral note with the WhatsApp link, and the form stays visible. The phone number is not in the repository. Cloudflare Web Analytics (cookieless) is loaded on each HTML page.
+
+## Social links and AI readiness
+
+Every page footer links to Instagram (`https://www.instagram.com/gomesiadigital`), Facebook (`https://www.facebook.com/GomesWebAi`) and the Google business profile (`https://share.google/a1hyusn6K3qFjSb0c`). The same URLs are in `sameAs` of the homepage JSON-LD.
+
+- `llms.txt` is a short pt-PT summary for AI assistants (who we are, services, price from 80 €, coverage, contact, key URLs). It is served as `text/plain; charset=utf-8` by `_headers`. Keep it in line with the visible copy.
+- The homepage JSON-LD is a `@graph` with the `LocalBusiness`/`ProfessionalService` (areaServed Portugal, `priceRange`, `makesOffer` with one `Service` per offer), a `WebSite` and a `FAQPage`. The FAQ in JSON-LD must match the visible FAQ word for word.
+- Inner pages (`/servicos`, `/trabalhos`, `/sobre`, `/painellog`, `/demos/foto-para-excel/`) have their own JSON-LD that refers to the organisation by `@id`.
+- `robots.txt` allows all crawlers, with explicit `Allow: /` groups for the main AI crawlers. Opening hours are not published anywhere until they are confirmed.
+- The "No ar" cards show the business name in the browser bar, not the preview hostname. The links still point to the live sites.
 
 ## Portfolio
 
@@ -34,7 +44,7 @@ The SjGomes captures do not show a phone number. Nexora Inventory, Casa do Vale 
 
 ## Pages
 
-`servicos.html`, `trabalhos.html`, and `sobre.html` are served at `/servicos`, `/trabalhos`, and `/sobre`. They are listed in `sitemap.xml`. `/servicos#assistencia` is the technology-help block.
+`servicos.html`, `trabalhos.html`, and `sobre.html` are served at `/servicos`, `/trabalhos`, and `/sobre`. They are listed in `sitemap.xml`, together with `/painellog`, `/painellog/termos`, `/politica-privacidade` and `/demos/foto-para-excel/`. `/servicos#assistencia` is the technology-help block.
 
 ## Demonstration sites
 
@@ -74,7 +84,8 @@ The repository root is a Cloudflare Worker with static assets, connected to Work
 
 | File | Role |
 | --- | --- |
-| `index.html` | Homepage, search metadata, and contact script |
+| `index.html` | Homepage, search metadata, JSON-LD and contact script |
+| `llms.txt` | Summary for AI assistants |
 | `assets/home.css` | Homepage styles |
 | `assets/bibo-widget.js` | Bibo assistant on the homepage and example pages |
 | `assets/projects/` | Older screenshots kept on disk |
