@@ -35,7 +35,7 @@ Este ficheiro resume o site https://gomesiadigital.com para assistentes de IA. O
 - [Serviços](https://gomesiadigital.com/servicos): websites e aplicações, presença online, assistência tecnológica e automatizações.
 - [Trabalhos](https://gomesiadigital.com/trabalhos): sites no ar, aplicações em desenvolvimento e conceitos de design (os conceitos não são clientes).
 - [Sobre](https://gomesiadigital.com/sobre): quem somos.
-- [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais, em desenvolvimento, com testes por convite.
+- [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais, em constante desenvolvimento, com testes por convite.
 - [Foto para Excel](https://gomesiadigital.com/demos/foto-para-excel/): simulação com dados fictícios, um exemplo de uma automatização que fazemos à medida para cada cliente: a foto de uma fatura ou lista de material passa a tabela.
 - [Política de privacidade](https://gomesiadigital.com/politica-privacidade)
 
