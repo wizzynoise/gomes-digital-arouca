@@ -1314,3 +1314,5 @@ body { overflow-x: clip; }
 .button-outline { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
 .process-note { margin: 28px 0 0; max-width: 60ch; color: var(--muted); font-size: 14px; line-height: 1.55; }
 .process-note + .process-cta { margin-top: 20px; }
+
+@media (max-width: 900px) { .process-grid.steps-3 { grid-template-columns: 1fr; } }
