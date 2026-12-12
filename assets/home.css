@@ -1260,3 +1260,30 @@ body { overflow-x: clip; }
   .idea-band { padding: 56px 16px; }
   .idea-band p { font-size: 16px; }
 }
+
+/* Equipa (página Sobre) */
+.team { display: grid; grid-template-columns: .9fr 1.1fr; background: var(--cream); border-top: 1px solid var(--line); }
+.team-photo { display: grid; place-items: center; margin: 64px 0 64px max(24px, calc((100vw - 1160px) / 5)); min-height: 380px; padding: 24px; border: 3px dashed var(--ink); border-radius: 12px; background: var(--lime); text-align: center; }
+.team-photo p { margin: 0; max-width: 18ch; font-size: clamp(1.15rem, 2vw, 1.5rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.25; color: var(--ink); }
+.team-copy { padding: 72px max(24px, calc((100vw - 1160px) / 5)) 72px 48px; }
+.team-copy h2 { margin: 0 0 18px; font-size: clamp(2rem, 4vw, 3.2rem); line-height: .98; letter-spacing: -.06em; font-weight: 800; overflow-wrap: break-word; }
+.team-copy h2 span { color: var(--accent); }
+.team-copy > p:not(.eyebrow) { max-width: 540px; margin: 0 0 14px; line-height: 1.65; color: var(--muted); font-size: 15px; }
+@media (max-width: 900px) {
+  .team { grid-template-columns: 1fr; }
+  .team-photo { margin: 40px 20px 0; min-height: 260px; }
+  .team-copy { padding: 40px 20px 64px; }
+}
+/* Política de privacidade */
+.legal { background: var(--cream); padding: 72px max(24px, calc((100vw - 1160px) / 5)) 88px; }
+.legal-inner { max-width: 46rem; }
+.legal h1 { margin: 0 0 10px; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1; letter-spacing: -.06em; font-weight: 800; overflow-wrap: break-word; }
+.legal-date { margin: 0 0 28px; font-size: 14px; font-weight: 700; color: var(--accent); }
+.legal h2 { margin: 32px 0 8px; font-size: 1.3rem; line-height: 1.2; letter-spacing: -.03em; font-weight: 800; }
+.legal p { margin: 0 0 12px; line-height: 1.65; color: var(--muted); font-size: 16px; }
+.legal p a:not(.text-link) { color: var(--ink); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+@media (max-width: 600px) { .legal { padding: 48px 20px 64px; } }
+/* Início: três trabalhos em destaque lado a lado */
+@media (min-width: 1000px) {
+  #trabalhos .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

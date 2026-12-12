@@ -9,7 +9,7 @@
     todos: 'Todos',
     live: 'Sites no ar',
     app: 'Apps em desenvolvimento',
-    conceito: 'Conceitos de design'
+    conceito: 'Conceitos'
   };
   function select(btn) {
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });

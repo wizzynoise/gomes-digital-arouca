@@ -33,7 +33,7 @@ The homepage hero shows the live SjGomes site in an animated browser window. Bel
 | SjGomes — Sistemas de som | Live site | https://sjgomes.sjgomesarouca.workers.dev | `assets/shots/sjgomes-desktop.webp`, `assets/shots/sjgomes-mobile.webp` |
 | 7Jardins — Serviços de jardinagem | Live site | https://7jardins26.vercel.app/ | `assets/shots/7jardins-desktop.webp`, `assets/shots/7jardins-mobile.webp` |
 | PainelLog | App in development | `/painellog` | `assets/painellog/stock.webp` (example data only) |
-| Foto para Excel | App in development | `/demos/foto-para-excel/` | `assets/shots/foto-para-excel-desktop.webp` |
+| Foto para Excel | Concept (simulation with fictitious data, example of a custom automation) | `/demos/foto-para-excel/` | `assets/shots/foto-para-excel-desktop.webp` |
 | Barbearia Leme | Design concept | `/demos/barbearia-leme/` | `assets/shots/barbearia-leme-desktop.webp` |
 | Mesa da Encosta | Design concept | `/demos/mesa-da-encosta/` | `assets/shots/mesa-da-encosta-desktop.webp` |
 | Atelier Nórd | Design concept | `/demos/atelier-nord/` | `assets/shots/atelier-nord-desktop.webp` |
@@ -87,7 +87,7 @@ The repository root is a Cloudflare Worker with static assets, connected to Work
 | `index.html` | Homepage, search metadata, JSON-LD and contact script |
 | `llms.txt` | Summary for AI assistants |
 | `assets/home.css` | Homepage styles |
-| `assets/bibo-widget.js` | Bibo assistant on the homepage and example pages |
+| `assets/bibo-widget.js` | Bibo chatbot code. Not loaded on any page since 12/12/2026 (Bibo was retired). Kept in the repository only |
 | `assets/projects/` | Older screenshots kept on disk |
 | `assets/shots/` | WebP captures used on the homepage hero and `/trabalhos` |
 | `assets/ui.js` | Portfolio filters, scroll reveal, and the hero tilt |
