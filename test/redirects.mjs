@@ -30,9 +30,9 @@ const cases = [
   },
   {
     name: "www with a port keeps path and query",
-    url: "https://www.gomesiadigital.com:8443/bibo/",
+    url: "https://www.gomesiadigital.com:8443/sobre",
     status: 301,
-    location: "https://gomesiadigital.com/bibo/",
+    location: "https://gomesiadigital.com/sobre",
     assets: false,
   },
   {
@@ -66,7 +66,7 @@ const cases = [
   },
   {
     name: "versioned preview is served",
-    url: "https://abc123-gomes-digital-arouca.sjgomesarouca.workers.dev/bibo/?preview=1",
+    url: "https://abc123-gomes-digital-arouca.sjgomesarouca.workers.dev/sobre?preview=1",
     status: 200,
     assets: true,
   },

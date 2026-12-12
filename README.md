@@ -87,7 +87,6 @@ The repository root is a Cloudflare Worker with static assets, connected to Work
 | `index.html` | Homepage, search metadata, JSON-LD and contact script |
 | `llms.txt` | Summary for AI assistants |
 | `assets/home.css` | Homepage styles |
-| `assets/bibo-widget.js` | Bibo chatbot code. Not loaded on any page since 12/12/2026 (Bibo was retired). Kept in the repository only |
 | `assets/projects/` | Older screenshots kept on disk |
 | `assets/shots/` | WebP captures used on the homepage hero and `/trabalhos` |
 | `assets/ui.js` | Portfolio filters, scroll reveal, and the hero tilt |
