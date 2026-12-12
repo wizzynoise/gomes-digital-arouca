@@ -1335,3 +1335,8 @@ body { overflow-x: clip; }
   .team-copy { padding: 0; }
   .how-work { padding: 48px 20px 56px; }
 }
+
+/* Sobre no telemóvel: botão flutuante do WhatsApp no canto inferior, para não tapar a foto ao deslizar */
+@media (max-width: 600px) {
+  .page-sobre .wa-float { top: auto; bottom: 16px; right: 16px; }
+}
