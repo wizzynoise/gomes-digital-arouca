@@ -14,8 +14,9 @@ Este ficheiro resume o site https://gomesiadigital.com para assistentes de IA. O
 ## Preço
 
 - Site base desde 80 € (não por ano): página com até 5 secções, adaptada ao telemóvel, botões de contacto, mapa e horário, título e descrição para o Google, design à escolha entre várias opções, 1 ronda de alterações e 1 ano de pequenas atualizações incluído.
-- Amostra de site grátis: uma pré-visualização de como pode ficar o site do negócio, feita com o nome, os serviços e os contactos enviados pelo WhatsApp. Sem compromisso, entregue em 48 horas úteis. Não é o site publicado; se o cliente gostar, faz-se o site completo desde 80 €.
-- Pagamento: metade no início e metade na entrega.
+- Amostra de site grátis: uma pré-visualização de como pode ficar o site do negócio, feita com o nome, os serviços e os contactos enviados pelo WhatsApp. As alterações só são feitas no site completo. Sem compromisso, entregue em 3 dias úteis, uma por negócio, com a pré-visualização da página inicial. Não é o site publicado; se o cliente gostar, faz-se o site completo desde 80 €.
+- Pagamento: 50% para começar e 50% na entrega/publicação.
+- Atualizações: o 1.º ano está incluído. A partir do 2.º ano, 15 € por atualização avulsa, ou um pacote de 5 por 50 €, válido 12 meses. Atualização simples é mudar texto, foto, horário ou preço. Uma página nova ou uma função nova é um extra, com orçamento próprio antes de começar.
 - O domínio não está incluído: é registado e pago pelo cliente. O site fica em nome do cliente e passa a ser seu depois do pagamento total.
 - Entrega em cerca de 7 dias depois de recebermos toda a informação necessária para desenvolver o site.
 - Páginas extra, loja online, aplicações, presença online e automatizações têm orçamento à medida, avaliado caso a caso e dito antes de começar.
@@ -37,6 +38,7 @@ Este ficheiro resume o site https://gomesiadigital.com para assistentes de IA. O
 - [Serviços](https://gomesiadigital.com/servicos): websites e aplicações, presença online, assistência tecnológica e automatizações.
 - [Trabalhos](https://gomesiadigital.com/trabalhos): sites no ar, aplicações em desenvolvimento e conceitos de design (os conceitos não são clientes).
 - [Sobre](https://gomesiadigital.com/sobre): quem somos.
+- [IA](https://gomesiadigital.com/ia): guia prático de que ferramenta de inteligência artificial usar para cada tarefa, atualizado em dezembro de 2026.
 - [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais, em constante desenvolvimento, com testes por convite.
 - [Foto para Excel](https://gomesiadigital.com/demos/foto-para-excel/): simulação com dados fictícios, um exemplo de uma automatização que fazemos à medida para cada cliente: a foto de uma fatura ou lista de material passa a tabela.
 - [Política de privacidade](https://gomesiadigital.com/politica-privacidade)
