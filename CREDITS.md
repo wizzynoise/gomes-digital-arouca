@@ -49,3 +49,7 @@ Files live in `assets/demos/`. The newer photographs use a full WebP and an 800p
 | `barro-tecidos.webp` | Tanya Barrow | [Shelves of fabric rolls in a shop](https://unsplash.com/photos/shelves-of-fabric-rolls-displayed-in-a-shop-entrance-C78C6diQeao) |
 | `barro-tacas.webp` | Vladimir Gladkov | [White ceramic bowls on a wooden table](https://unsplash.com/photos/white-ceramic-bowls-on-brown-wooden-table-MzWv_J0M6Ek) |
 | `barro-prato.webp` | Adio Winoto | [A ceramic bowl on a wooden table](https://unsplash.com/photos/black-ceramic-bowl-with-sliced-apple-and-purple-cheese-on-brown-wooden-table-2vizGxszEG4) |
+
+## AI tool marks
+
+The small monochrome marks for ChatGPT (OpenAI), Claude, Gemini, Perplexity, Mistral AI and Meta AI in the home page strip are taken from [Simple Icons](https://simpleicons.org/) (CC0 1.0). Copilot and Midjourney appear as text because Simple Icons has no mark for them. All names and marks belong to their owners. The site states that there is no official partnership.
