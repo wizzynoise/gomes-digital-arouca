@@ -39,7 +39,7 @@ Este ficheiro resume o site https://gomesiadigital.com para assistentes de IA. O
 - [Trabalhos](https://gomesiadigital.com/trabalhos): sites no ar, aplicações em desenvolvimento e conceitos de design (os conceitos não são clientes).
 - [Sobre](https://gomesiadigital.com/sobre): quem somos.
 - [IA](https://gomesiadigital.com/ia): guia prático de que ferramenta de inteligência artificial usar para cada tarefa, atualizado em dezembro de 2026.
-- [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais, em constante desenvolvimento, com testes por convite.
+- [PainelLog](https://gomesiadigital.com/painellog): aplicação de stock de painéis e materiais de armazém, em constante desenvolvimento. Registo aberto com 30 dias grátis, sem cartão e sem código de convite; no fim, a conta passa a modo só de leitura, sem apagar dados (consulta e exportação em Excel continuam). Para ativar um plano, contacto por sjgomesarouca@gmail.com. As contas fundadoras mantêm acesso permanente. Termos: https://gomesiadigital.com/painellog/termos
 - [Foto para Excel](https://gomesiadigital.com/demos/foto-para-excel/): simulação com dados fictícios, um exemplo de uma automatização que fazemos à medida para cada cliente: a foto de uma fatura ou lista de material passa a tabela.
 - [Política de privacidade](https://gomesiadigital.com/politica-privacidade)
 
