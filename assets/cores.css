@@ -1,0 +1,93 @@
+/* Nova paleta Gomes IA Digital (26/12/2026). Carregado depois de home.css em todas as páginas exceto /painellog.
+   Azul-noite #0B1E3A, verde #1B9A7A (decorativo), verde de texto #15755D (verde escurecido para contraste AA), verde-menta #4ED0A6, creme #F7F3EB. */
+:root { --ink: #0b1e3a; --muted: #4b5870; --cream: #f7f3eb; --line: #dde1e6; --lime: #4ed0a6; --lime-ink: #15755d; --accent: #15755d; }
+.nav-links > a:not(.nav-cta) { color: #3b4a63; }
+.eyebrow { color: #3b4a63; }
+.eyebrow-dot { background: #1b9a7a; }
+.hero-art { background: #d3efe8; }
+.hero-art:before { border: 1px solid rgba(11, 30, 58, .16); }
+.art-orbit { border: 1px solid rgba(11, 30, 58, .19); }
+.art-card { box-shadow: 20px 24px 0 rgba(11, 30, 58, .08); }
+.art-card-top { color: #3b4a63; }
+.art-grid { background: repeating-linear-gradient(0deg, transparent 0 31px, #e7eeeb 32px); border-left: 1px solid #dde1e6; }
+.service-top { color: #3b4a63; }
+.service-card p { color: #1f2f4a; }
+.price-band .eyebrow { color: #d6e0ee; }
+.price-band > p, .price-scope { color: #d8e2ef; }
+.price-band > p.price-note { color: #a3b1c6; }
+.sector-card { border: 1px solid rgba(11, 30, 58, .08); }
+.sector-card p { color: #1f2f4a; }
+.trust-list li { border: 1px solid rgba(11, 30, 58, .08); }
+.project-card { border: 1px solid rgba(11, 30, 58, .08); }
+.stage { background: #e6f3ee; }
+.shot { border: 1px solid rgba(11, 30, 58, .14); box-shadow: 0 14px 28px rgba(11, 30, 58, .12); }
+.about { background: #e9efe9; }
+.portrait-note { color: #0b1e3a; }
+.process-step > span { color: #3b4a63; }
+.faq-contact { background: #dcf3ec; }
+.faq-item { border-top: 1px solid rgba(11, 30, 58, .28); }
+.contact-form .eyebrow { color: #d6e0ee; }
+.contact-form label { color: #d6e0ee; }
+.contact-form input, .contact-form textarea { border-bottom: 1px solid #93a3bb; }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #a3b1c6; }
+.contact-form small, .form-note { color: #d6e0ee; }
+.form-success { border: 1px solid #93a3bb; }
+footer { background: #0b1e3a; }
+.footer-brand p { color: #d6e0ee; }
+.footer-contact span { color: #d6e0ee; }
+.footer-brand small, .footer-contact small { color: #d6e0ee; }
+.footer-bottom { border-top: 1px solid #2c4468; color: #d6e0ee; }
+.offer-item { border: 1px solid rgba(11, 30, 58, .1); }
+.offer-item p { color: #1f2f4a; }
+.about-facts p { background: #13294d; border: 1px solid #2c4468; }
+.auto-grid article { border: 1px solid rgba(11, 30, 58, .08); }
+.note-paper th, .note-paper td, .sheet th, .sheet td { border-bottom: 1px solid rgba(11, 30, 58, .12); }
+.steps li { border: 1px solid rgba(11, 30, 58, .14); }
+.piece { border: 1px solid rgba(11, 30, 58, .08); }
+.piece-a { background: #f1f6f1; }
+.piece-copy > p { color: #1f2f4a; }
+.laptop { box-shadow: 0 16px 30px rgba(11, 30, 58, .12); }
+.phone { box-shadow: 0 14px 26px rgba(11, 30, 58, .22); }
+.bill { box-shadow: 0 10px 22px rgba(11, 30, 58, .28); }
+.excel-sheet { box-shadow: 0 8px 16px rgba(11, 30, 58, .16); }
+.excel-sheet td, .excel-phone td { border-bottom: 1px solid rgba(11, 30, 58, .12); }
+.showcase-ask .mail-line { color: #d6e0ee; }
+.mock-browser { box-shadow: 0 24px 50px rgba(11, 30, 58, .22), 0 0 0 1px rgba(11, 30, 58, .2); }
+.mock-url { background: #13294d; color: #d6e0ee; }
+.mock-live-badge { box-shadow: 0 4px 12px rgba(11, 30, 58, .16); }
+.work-card { border: 1px solid rgba(11, 30, 58, .08); }
+.work-stage { background: #e6f3ee; }
+.work-card[data-kind="app"] .work-stage { background: #dcf3ec; }
+.badge { box-shadow: 0 4px 12px rgba(11, 30, 58, .08); }
+.browser-frame { box-shadow: 0 16px 32px rgba(11, 30, 58, .16); }
+.browser-dots i { background: #2c4468; }
+.browser-dots i:nth-child(2) { background: #4ed0a6; }
+.browser-url { background: #13294d; color: #d6e0ee; }
+.phone-frame { box-shadow: 0 16px 28px rgba(11, 30, 58, .24); }
+.phone-frame:before { background: #23395c; }
+.work-note { color: #3b4a63 !important; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .work-card:hover, .work-card:focus-within { box-shadow: 0 18px 40px rgba(11, 30, 58, .14); }
+  .sector-card:hover { box-shadow: 0 14px 28px rgba(11, 30, 58, .1); }
+}
+@keyframes mock-badge {
+  0%, 24% { box-shadow: 0 0 0 0 rgba(78, 208, 166, 0); }
+  32%, 44% { box-shadow: 0 0 0 8px rgba(78, 208, 166, .35); }
+  54% { box-shadow: 0 4px 12px rgba(11, 30, 58, .16); }
+  66% { box-shadow: 0 0 0 8px rgba(78, 208, 166, .28); }
+  86% { box-shadow: 0 4px 12px rgba(11, 30, 58, .16); }
+}
+.sample-copy > p:not(.eyebrow) { color: #1f2f4a; }
+.sample-facts li { border: 1px solid rgba(11, 30, 58, .14); }
+.how-work { background: #e9efe9; }
+.ai-strip-title { color: #3b4a63; }
+.ai-logos li { border: 1px solid rgba(11, 30, 58, .14); }
+.ia-rule p { color: #1f2f4a; }
+.ia-card { border: 1px solid rgba(11, 30, 58, .1); }
+.ia-sub { color: #1f2f4a; }
+.ia-tools li { border-top: 1px solid rgba(11, 30, 58, .14); }
+.ia-tag { border: 1px solid rgba(11, 30, 58, .14); color: #3b4a63; }
+.ia-tools p { color: #1f2f4a; }
+.ia-cta p:not(.eyebrow) { color: #1f2f4a; }
+/* Palavras destacadas sobre fundo verde-menta: azul-noite (o verde de texto ficaria em 2,9:1). */
+.sample-copy h2 span, .ia-cta h2 span { color: var(--ink); }
