@@ -53,3 +53,7 @@ Files live in `assets/demos/`. The newer photographs use a full WebP and an 800p
 ## AI tool marks
 
 The small monochrome marks for ChatGPT (OpenAI), Claude, Gemini, Perplexity, Mistral AI and Meta AI in the home page strip are taken from [Simple Icons](https://simpleicons.org/) (CC0 1.0). Copilot and Midjourney appear as text because Simple Icons has no mark for them. All names and marks belong to their owners. The site states that there is no official partnership.
+
+## Logótipo Gomes IA Digital (26/12/2026)
+
+Os ficheiros em `assets/marca/` vêm da pasta do Google Drive «Identidade visual — Gomes IA Digital e PainelLog (26 dez 2026)», série «gomes-ia-digital» de 26/12/2026. As versões WebP do logótipo horizontal foram recortadas e redimensionadas a partir dos PNG do Drive. O favicon de 16 px e a imagem de partilha `og-gomes-ia-digital.jpg` foram gerados a partir do ícone de 512 px e do logótipo horizontal.
