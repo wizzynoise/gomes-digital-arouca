@@ -12,6 +12,7 @@ if (location.hostname.endsWith('github.io')) {
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="theme-color" content="#f6f4eb">
 <title>PainelLog — A solução para o armazém que sempre procurou.</title>
 <meta name="description" content="O PainelLog gere o stock de painéis, madeira e materiais de armazém. App da Gomes IA Digital, em constante desenvolvimento. Registo aberto, com 30 dias grátis e sem cartão.">
@@ -77,80 +78,7 @@ if (location.hostname.endsWith('github.io')) {
 }
 </script>
 <link rel="stylesheet" href="assets/home.css">
-<style>
-/* Page-specific styles for /painellog. Reuses home.css tokens. */
-.pl-hero { width: min(1160px, calc(100% - 48px)); margin: 18px auto 0; padding: 40px 0 72px; }
-.pl-badge { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; margin: 0 0 22px; padding: 7px 12px; border-radius: 999px; background: var(--lime); color: var(--ink); font-size: 12px; font-weight: 800; letter-spacing: .02em; line-height: 1.35; white-space: normal; }
-.pl-badge:before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
-.pl-hero h1 { margin: 0; max-width: 15ch; font-size: clamp(2.4rem, 5.6vw, 5.2rem); line-height: .95; letter-spacing: -.06em; font-weight: 800; overflow-wrap: break-word; }
-.pl-hero h1 span { color: var(--accent); }
-.pl-hero h1 .pl-name { color: var(--ink); }
-.pl-free { margin: 18px 0 0; color: var(--ink); font-size: 20px; font-weight: 800; line-height: 1.35; }
-.pl-intro { max-width: 36rem; margin: 28px 0 0; color: var(--muted); font-size: 18px; line-height: 1.6; }
-.pl-intro + .pl-intro { margin-top: 14px; }
-.pl-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; width: min(100%, 22rem); margin-top: 28px; }
-.pl-cta .button { width: 100%; max-width: 100%; line-height: 1.35; text-align: center; white-space: normal; }
-.pl-cta .button-quiet { background: transparent; color: var(--ink); border: 1.5px solid rgba(16, 42, 43, .38); }
-.pl-trial { width: 100%; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
-.pl-trial a { display: block; width: fit-content; max-width: 100%; margin-top: 4px; font-weight: 800; text-underline-offset: 3px; }
-.pl-end .pl-trial a { margin-inline: auto; }
-.pl-hero + .section { padding-top: 8px; }
-.pl-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.pl-col { padding: 30px 28px 32px; border-radius: 8px; border: 1px solid rgba(16, 42, 43, .1); }
-.pl-col.before { background: #ebe6d8; border-radius: 26px 8px 8px 8px; }
-.pl-col.after { background: var(--lime); border-radius: 8px 26px 8px 8px; }
-.pl-col h2 { margin: 0 0 20px; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.05em; line-height: 1; }
-.pl-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.pl-col li { position: relative; padding-left: 26px; font-size: 16px; line-height: 1.5; color: #243e3c; }
-.pl-col li:before { position: absolute; left: 0; top: 0; font-weight: 800; }
-.pl-col.before li:before { content: "×"; color: #9a4a22; }
-.pl-col.after li:before { content: "✓"; color: var(--lime-ink); }
-.pl-screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; margin: 0; padding: 0; }
-.pl-screen { margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.pl-phone { position: relative; width: min(100%, 250px); aspect-ratio: 9 / 19.5; padding: 10px; border-radius: 34px; background: var(--ink); box-shadow: 0 18px 40px #102a2b26; }
-.pl-phone:before { content: ""; position: absolute; top: 18px; left: 50%; width: 64px; height: 6px; margin-left: -32px; border-radius: 6px; background: #2b4547; z-index: 2; }
-.pl-display { position: relative; height: 100%; border-radius: 25px; overflow: hidden; background: var(--paper); }
-.pl-display img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; z-index: 1; }
-/* Placeholder shown until the real screenshot exists in assets/painellog/. */
-.pl-placeholder { height: 100%; padding: 44px 16px 16px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
-.pl-placeholder b { font-size: 17px; letter-spacing: -.04em; }
-.pl-placeholder i { display: block; height: 34px; border-radius: 8px; background: #e7efe4; }
-.pl-placeholder i:nth-of-type(2) { background: var(--blue); }
-.pl-placeholder i:nth-of-type(4) { background: #ebe6d8; }
-.pl-placeholder i.short { width: 60%; }
-.pl-screen figcaption { margin-top: 18px; max-width: 26ch; }
-.pl-screen h3 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.04em; }
-.pl-screen p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
-.pl-note { margin: 28px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
-.pl-end { background: #dcefe9; color: var(--ink); padding: 96px 24px; text-align: center; }
-.pl-end h2 { margin: 0 auto 32px; max-width: 18ch; font-size: clamp(2rem, 4.4vw, 3.8rem); line-height: 1; letter-spacing: -.055em; overflow-wrap: break-word; }
-.pl-end h2 span { color: var(--accent); }
-.pl-end .pl-cta { align-items: center; margin: 0 auto; }
-.pl-end .pl-trial { text-align: center; }
-.pl-credit { margin: 28px 0 0; color: var(--muted); font-size: 14px; }
-@media (max-width: 900px) {
-  .pl-hero { width: calc(100% - 32px); padding: 24px 0 48px; }
-  .pl-compare, .pl-screens { grid-template-columns: 1fr; }
-  .pl-screens { gap: 48px; }
-  .pl-phone { width: min(100%, 220px); }
-  .pl-end { padding: 72px 16px; }
-}
-@media (max-width: 420px) {
-  .pl-hero h1 { font-size: 2.5rem; letter-spacing: -.05em; }
-  .pl-intro { font-size: 16px; }
-  .pl-col { padding: 26px 20px 28px; }
-}
-.pl-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.pl-steps li { padding: 24px 22px; border-radius: 8px; background: var(--paper); border: 1px solid rgba(16, 42, 43, .1); }
-.pl-steps li:nth-child(2) { background: var(--blue); border-color: transparent; }
-.pl-steps li:nth-child(3) { background: #ebe6d8; border-color: transparent; }
-.pl-steps b { display: block; margin-bottom: 8px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
-.pl-steps p { margin: 0; color: #243e3c; font-size: 15px; line-height: 1.55; }
-.pl-steps-note { margin: 20px 0 0; max-width: 60ch; color: var(--muted); font-size: 15px; line-height: 1.6; }
-.pl-steps-note a { font-weight: 800; overflow-wrap: anywhere; }
-.pl-trial-steps .section-heading { margin-bottom: 28px; }
-@media (max-width: 900px) { .pl-steps { grid-template-columns: 1fr; } }
-</style>
+<link rel="stylesheet" href="assets/painellog/painellog.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -170,106 +98,242 @@ if (location.hostname.endsWith('github.io')) {
 </div>
 </nav>
 
+<div class="pl">
+
 <section class="pl-hero" aria-labelledby="pl-titulo">
-<p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Aplicações · PainelLog</p>
-<p class="pl-badge">Em constante desenvolvimento · 30 dias grátis, sem cartão</p>
-<h1 id="pl-titulo">A solução para o armazém que sempre procurou.</h1>
-<p class="pl-free">30 dias grátis, sem cartão e sem código de convite. Em constante desenvolvimento, com atualizações todas as semanas.</p>
-<p class="pl-intro">O PainelLog é uma app simples para gerir o stock de painéis, madeira e outros materiais de armazém. Mostra o que há, onde está e o que entrou e saiu, com poucos toques no telemóvel, para substituir as folhas de Excel.</p>
-<p class="pl-intro">O registo está aberto: qualquer empresa pode criar conta e testar o PainelLog gratuitamente durante 30 dias. No fim, a conta passa a modo só de leitura. Nenhum dado é apagado e pode continuar a consultar o stock e exportar tudo em Excel.</p>
-<div class="pl-cta">
-<a class="button button-lime" href="https://painellog.gomesiadigital.com">Experimentar 30 dias grátis</a>
-<a class="button button-quiet" href="https://wa.me/message/5VB7SV74VVEKE1" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
-<p class="pl-trial">Sem cartão. Já tem conta? <a href="https://painellog.gomesiadigital.com">Entrar no PainelLog</a> <a href="/painellog/termos">Termos do teste</a></p>
+<div class="pl-wrap pl-hero-grid">
+<div>
+<span class="pl-eyebrow" data-revela>Gestão de stock de armazém</span>
+<h1 id="pl-titulo">
+<span class="linha"><span>Saiba o que tem.</span></span>
+<span class="linha"><span>Saiba <em>onde</em> está.</span></span>
+</h1>
+<p class="pl-hero-sub" data-revela>O PainelLog organiza painéis, madeira e outros materiais do armazém, e regista o que entra e sai. Sem folhas de Excel, sem papéis perdidos.</p>
+<div class="pl-cta" data-revela>
+<a class="pl-btn" href="https://painellog.gomesiadigital.com">Teste grátis <span class="arr" aria-hidden="true">→</span></a>
+<a class="pl-btn quiet" href="https://painellog.gomesiadigital.com">Entrar no PainelLog</a>
+<span class="pl-gratis"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#c7f36a"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#102a2b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>30 dias grátis, sem cartão</span>
+</div>
+<p class="pl-secundario" data-revela>Dúvidas? <a href="https://wa.me/message/5VB7SV74VVEKE1" target="_blank" rel="noopener">Fale connosco no WhatsApp</a></p>
+<div class="pl-scroll-hint" data-revela><span class="fio"></span> Deslize e veja a funcionar</div>
+</div>
+
+<div class="pl-cena" id="cena" aria-hidden="true">
+<div class="pl-pilha" id="pilha">
+<div class="pl-painel pl-p1" data-flutua="14"><span>MDF cru</span><small>19 mm · 2800×2070</small></div>
+<div class="pl-painel pl-p2" data-flutua="10"><span>Melamina branca</span><small>16 mm</small></div>
+<div class="pl-painel pl-p3" data-flutua="16"><span>Contraplacado</span><small>18 mm</small></div>
+<div class="pl-painel pl-p4" data-flutua="8"><span>Aglomerado</span><small>15 mm</small></div>
+</div>
+<div class="pl-cartao-flutua" data-flutua="22">
+<div class="rot">Em stock</div>
+<div class="num"><span data-conta="42">42</span> <span>placas</span></div>
+<div class="onde"><i></i>Pavilhão 1 · Corredor B · Posição 3</div>
+</div>
+<div class="pl-selo" data-flutua="18">Stock atualizado ✓</div>
+</div>
 </div>
 </section>
 
-<section class="section is-quiet pl-trial-steps" aria-labelledby="pl-teste">
-<div class="section-heading">
-<p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Teste grátis</p>
-<h2 id="pl-teste">Como funcionam <span>os 30 dias.</span></h2>
+<div class="pl-faixa-caixa"><div class="pl-faixa" aria-hidden="true">
+<div class="pl-faixa-trilho">
+<span>Pesquisa <b>✦</b> Localização <b>✦</b> Entradas e saídas <b>✦</b> Reservas <b>✦</b> Exportação em Excel <b>✦</b></span>
+<span>Pesquisa <b>✦</b> Localização <b>✦</b> Entradas e saídas <b>✦</b> Reservas <b>✦</b> Exportação em Excel <b>✦</b></span>
 </div>
-<ol class="pl-steps">
-<li><b>Dia 1 a 30</b><p>Cria a conta da empresa e usa o PainelLog sem custo. Não pedimos cartão nem código de convite.</p></li>
-<li><b>Dia 25 a 30</b><p>Um aviso discreto na app mostra os dias que faltam.</p></li>
-<li><b>Dia 31 em diante</b><p>A conta passa a modo só de leitura. Nenhum dado é apagado: continua a consultar o stock e a exportar tudo em Excel.</p></li>
-</ol>
-<p class="pl-steps-note">Para voltar a registar movimentos ou alterações, basta ativar um plano: contacte-nos por <a href="mailto:sjgomesarouca@gmail.com">sjgomesarouca@gmail.com</a>. As contas fundadoras mantêm acesso permanente. Os convites de equipa continuam ativos para convidar colegas para a mesma empresa.</p>
-</section>
+</div></div>
 
-<section class="section is-quiet" aria-label="Antes e depois">
-<div class="pl-compare">
-<div class="pl-col before">
-<h2>Antes</h2>
-<ul>
-<li>Dezenas de folhas de Excel, cada uma com a sua versão.</li>
-<li>Papéis e apontamentos soltos no armazém.</li>
-<li>Reservas que ninguém sabe se ainda estão de pé.</li>
-<li>Fornecedores e encomendas espalhados por emails e chamadas.</li>
-<li>«Onde está aquela placa?» — e meia hora à procura.</li>
+<section class="pl-antes" aria-labelledby="pl-antes-t">
+<div class="pl-wrap pl-antes-grid">
+<div>
+<div class="pl-sec-cab" data-revela><span class="pl-sec-num">01</span><span class="pl-sec-rot">O antes</span></div>
+<h2 id="pl-antes-t" data-revela>Procurar. Adivinhar. <em>Voltar a contar.</em></h2>
+<p class="pl-sec-sub" data-revela>Quando o stock vive em folhas de cálculo e papéis soltos, cada encomenda começa com uma dúvida.</p>
+<ul class="pl-antes-lista">
+<li data-revela><span class="x">✕</span>«Ainda temos daquela placa?» — ninguém sabe ao certo.</li>
+<li data-revela><span class="x">✕</span>Dezenas de folhas de Excel, cada uma com a sua versão.</li>
+<li data-revela><span class="x">✕</span>Saídas registadas «depois» — e o depois nunca chega.</li>
+<li data-revela><span class="x">✕</span>Reservas que ninguém sabe se ainda estão de pé.</li>
 </ul>
 </div>
-<div class="pl-col after">
-<h2>Depois</h2>
-<ul>
-<li>Entradas e saídas registadas em poucos toques, no telemóvel.</li>
-<li>Cada placa com a sua localização no armazém.</li>
-<li>Reservas e fornecedores no mesmo sítio.</li>
-<li>Aviso visual quando um material fica abaixo do mínimo.</li>
-<li>Uma só lista, sempre atualizada, para toda a equipa.</li>
-</ul>
+<div class="pl-papelada" aria-hidden="true">
+<div class="pl-folha pl-f1" data-papel="-5">
+<h4>Stock_final_v7_AGORA_SIM.xlsx</h4>
+<table>
+<tr><th>Material</th><th>Qtd.</th></tr>
+<tr><td>MDF 19 mm</td><td class="riscado">38</td></tr>
+<tr><td>Melamina branca</td><td>12 <span class="duvida">?</span></td></tr>
+<tr><td>Contraplacado 18 mm</td><td class="duvida">ver</td></tr>
+</table>
+</div>
+<div class="pl-folha pl-f2" data-papel="6"><p>«Saíram 3 placas de MDF ontem — registar quando der.»</p></div>
+<div class="pl-folha pl-f3" data-papel="-3">
+<h4>Inventário (rascunho)</h4>
+<div class="barra"></div><div class="barra curta"></div><div class="barra"></div>
+</div>
 </div>
 </div>
 </section>
 
-<section class="section is-quiet" aria-labelledby="pl-ecras">
-<div class="section-heading">
-<p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>PainelLog</p>
-<h2 id="pl-ecras">Ecrãs da <span>aplicação.</span></h2>
+<section aria-labelledby="pl-app-t">
+<div class="pl-wrap">
+<div class="pl-sec-cab" data-revela><span class="pl-sec-num">02</span><span class="pl-sec-rot">A app no telemóvel</span></div>
+<h2 id="pl-app-t" data-revela>O depois, em <em>poucos toques.</em></h2>
+<p class="pl-sec-sub" data-revela>Continue a deslizar: o telemóvel mostra o que acontece na app. Os dados dos ecrãs são ilustrativos.</p>
+
+<div class="pl-app-grid">
+<div class="pl-tel-caixa">
+<div class="pl-tel" id="telemovel">
+<div class="pl-ecra">
+<div class="pl-ecra-topo"><span class="app"><i></i>PainelLog</span><span>09:41</span></div>
+
+<div class="pl-vista ativa" data-vista="0">
+<h3>Pesquisar material</h3>
+<div class="pl-pesquisa">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#102a2b" stroke-width="2.4"/><path d="M20 20l-3.8-3.8" stroke="#102a2b" stroke-width="2.4" stroke-linecap="round"/></svg>
+<span id="texto-pesquisa">MDF 19</span><span class="cursor"></span>
 </div>
-<ul class="pl-screens">
-<li class="pl-screen">
-<div class="pl-phone">
-<div class="pl-display">
-<!-- Drop the real screenshot at assets/painellog/stock.webp; hidden if missing. -->
-<img src="assets/painellog/stock.webp" width="390" height="845" alt="Lista de stock do PainelLog, com Lista/Cartões, Filtros, Ordenar, «Stock baixo · 0» e 13 referências" loading="lazy" onerror="this.remove()">
-<div class="pl-placeholder" aria-hidden="true"><b>Lista de stock</b><i></i><i></i><i class="short"></i><i></i><i></i><i class="short"></i></div>
+<div class="pl-resultado destaca"><div><div class="nome">MDF 19 mm</div><div class="det">2800 × 2070 · Corredor B</div></div><div class="qtd">42<small>placas</small></div></div>
+<div class="pl-resultado"><div><div class="nome">MDF hidrófugo 19 mm</div><div class="det">2800 × 2070 · Corredor B</div></div><div class="qtd">17<small>placas</small></div></div>
+<div class="pl-resultado"><div><div class="nome">MDF lacado 19 mm</div><div class="det">2800 × 2070 · Corredor C</div></div><div class="qtd">9<small>placas</small></div></div>
+</div>
+
+<div class="pl-vista" data-vista="1">
+<h3>Quantidade e localização</h3>
+<div class="pl-ficha">
+<div class="rot">MDF 19 mm</div>
+<div class="nome">2800 × 2070</div>
+<div class="grande">42 <span>placas</span></div>
+<dl class="pl-loc">
+<div><dt>Pavilhão</dt><dd>1</dd></div>
+<div><dt>Zona</dt><dd>A</dd></div>
+<div><dt>Corredor</dt><dd>B</dd></div>
+<div><dt>Posição</dt><dd>3</dd></div>
+</dl>
+</div>
+<div class="pl-mini"><div>Última entrada <span>hoje, 08:12</span></div></div>
+</div>
+
+<div class="pl-vista" data-vista="2">
+<h3>Movimentar</h3>
+<div class="pl-saida">
+<div class="rot">MDF 19 mm — quantas saem?</div>
+<div class="pl-tipo"><span class="on">Saída</span><span>Entrada</span></div>
+<div class="pl-contador"><span class="menos">−</span><span class="valor">1</span><span class="mais">+</span></div>
+<div class="pl-confirmar">Confirmar saída</div>
+</div>
+<div class="pl-feito"><span class="certo"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Registado. Restam <b>41</b> placas.</span></div>
+</div>
+
+<div class="pl-vista" data-vista="3">
+<h3>Reservas</h3>
+<div class="pl-reserva"><div class="nome">Contraplacado 18 mm</div><div class="det">6 placas · reservadas para a encomenda 1042</div><span class="estado">Reservado</span></div>
+<div class="pl-reserva"><div class="nome">Melamina branca 16 mm</div><div class="det">10 placas · reservadas para a encomenda 1045</div><span class="estado">Reservado</span></div>
+<div class="pl-mini"><div>Disponível sem reserva <span>MDF 19 mm · 41</span></div></div>
+</div>
+
 </div>
 </div>
-<figcaption><h3>Lista de stock</h3><p>Todos os materiais à vista, com cores e texturas por material.</p></figcaption>
-</li>
-<li class="pl-screen">
-<div class="pl-phone">
-<div class="pl-display">
-<!-- Drop the real screenshot at assets/painellog/entrada.webp; hidden if missing. -->
-<img src="assets/painellog/entrada.webp" width="390" height="845" alt="Ecrã «Movimentar» do PainelLog, para escolher o painel a movimentar" loading="lazy" onerror="this.remove()">
-<div class="pl-placeholder" aria-hidden="true"><b>Movimentar</b><i></i><i></i><i class="short"></i><i></i><i></i><i class="short"></i></div>
+<div class="pl-pontos" aria-hidden="true"><i class="ativo"></i><i></i><i></i><i></i></div>
+</div>
+
+<div class="pl-passos">
+<article class="pl-passo ativo" data-passo="0">
+<div class="pl-passo-tel" aria-hidden="true"><div class="pl-tel"><div class="pl-ecra"><div class="pl-ecra-topo"><span class="app"><i></i>PainelLog</span><span>09:41</span></div><div class="pl-vista ativa" data-vista="0">
+<h3>Pesquisar material</h3>
+<div class="pl-pesquisa">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#102a2b" stroke-width="2.4"/><path d="M20 20l-3.8-3.8" stroke="#102a2b" stroke-width="2.4" stroke-linecap="round"/></svg>
+<span>MDF 19</span><span class="cursor"></span>
+</div>
+<div class="pl-resultado destaca"><div><div class="nome">MDF 19 mm</div><div class="det">2800 × 2070 · Corredor B</div></div><div class="qtd">42<small>placas</small></div></div>
+<div class="pl-resultado"><div><div class="nome">MDF hidrófugo 19 mm</div><div class="det">2800 × 2070 · Corredor B</div></div><div class="qtd">17<small>placas</small></div></div>
+<div class="pl-resultado"><div><div class="nome">MDF lacado 19 mm</div><div class="det">2800 × 2070 · Corredor C</div></div><div class="qtd">9<small>placas</small></div></div>
+</div></div></div></div><span class="n">Passo um</span><h3>Pesquise o material</h3><p>Escreva «MDF 19» e a app mostra logo o que existe, enquanto escreve. Sem abrir ficheiros nem perguntar a ninguém.</p></article>
+<article class="pl-passo" data-passo="1">
+<div class="pl-passo-tel" aria-hidden="true"><div class="pl-tel"><div class="pl-ecra"><div class="pl-ecra-topo"><span class="app"><i></i>PainelLog</span><span>09:41</span></div><div class="pl-vista ativa" data-vista="1">
+<h3>Quantidade e localização</h3>
+<div class="pl-ficha">
+<div class="rot">MDF 19 mm</div>
+<div class="nome">2800 × 2070</div>
+<div class="grande">42 <span>placas</span></div>
+<dl class="pl-loc">
+<div><dt>Pavilhão</dt><dd>1</dd></div>
+<div><dt>Zona</dt><dd>A</dd></div>
+<div><dt>Corredor</dt><dd>B</dd></div>
+<div><dt>Posição</dt><dd>3</dd></div>
+</dl>
+</div>
+<div class="pl-mini"><div>Última entrada <span>hoje, 08:12</span></div></div>
+</div></div></div></div><span class="n">Passo dois</span><h3>Veja a quantidade e a localização</h3><p>Quantas placas há e onde estão guardadas: pavilhão, zona, corredor e posição. No telemóvel ou no computador.</p></article>
+<article class="pl-passo" data-passo="2">
+<div class="pl-passo-tel" aria-hidden="true"><div class="pl-tel"><div class="pl-ecra"><div class="pl-ecra-topo"><span class="app"><i></i>PainelLog</span><span>09:41</span></div><div class="pl-vista ativa" data-vista="2">
+<h3>Movimentar</h3>
+<div class="pl-saida">
+<div class="rot">MDF 19 mm — quantas saem?</div>
+<div class="pl-tipo"><span class="on">Saída</span><span>Entrada</span></div>
+<div class="pl-contador"><span class="menos">−</span><span class="valor">1</span><span class="mais">+</span></div>
+<div class="pl-confirmar">Confirmar saída</div>
+</div>
+<div class="pl-feito"><span class="certo"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Registado. Restam <b>41</b> placas.</span></div>
+</div></div></div></div><span class="n">Passo três</span><h3>Registe a saída em Movimentar</h3><p>Escolha o material, indique a quantidade e confirme. O stock fica atualizado na hora, e o mesmo vale para as entradas.</p></article>
+<article class="pl-passo" data-passo="3">
+<div class="pl-passo-tel" aria-hidden="true"><div class="pl-tel"><div class="pl-ecra"><div class="pl-ecra-topo"><span class="app"><i></i>PainelLog</span><span>09:41</span></div><div class="pl-vista ativa" data-vista="3">
+<h3>Reservas</h3>
+<div class="pl-reserva"><div class="nome">Contraplacado 18 mm</div><div class="det">6 placas · reservadas para a encomenda 1042</div><span class="estado">Reservado</span></div>
+<div class="pl-reserva"><div class="nome">Melamina branca 16 mm</div><div class="det">10 placas · reservadas para a encomenda 1045</div><span class="estado">Reservado</span></div>
+<div class="pl-mini"><div>Disponível sem reserva <span>MDF 19 mm · 41</span></div></div>
+</div></div></div></div><span class="n">Passo quatro</span><h3>Guarde material com reservas</h3><p>Reserve placas para uma encomenda. Toda a equipa vê o que já está reservado.</p></article>
 </div>
 </div>
-<figcaption><h3>Movimentar</h3><p>Escolher o painel a movimentar.</p></figcaption>
-</li>
-<li class="pl-screen">
-<div class="pl-phone">
-<div class="pl-display">
-<!-- Drop the real screenshot at assets/painellog/movimentos.webp; hidden if missing. -->
-<img src="assets/painellog/movimentos.webp" width="390" height="845" alt="Ecrã «Movimentos» do PainelLog, com o histórico de entradas e saídas" loading="lazy" onerror="this.remove()">
-<div class="pl-placeholder" aria-hidden="true"><b>Movimentos</b><i></i><i></i><i class="short"></i><i></i><i></i><i class="short"></i></div>
 </div>
-</div>
-<figcaption><h3>Movimentos</h3><p>Histórico de entradas e saídas, com pesquisa e filtros.</p></figcaption>
-</li>
-</ul>
 </section>
 
-<section class="pl-end" aria-labelledby="pl-fundo">
-<h2 id="pl-fundo">Mais de 20 anos de indústria e logística, transformados numa <span>app simples.</span></h2>
-<div class="pl-cta">
-<a class="button button-lime" href="https://painellog.gomesiadigital.com">Experimentar 30 dias grátis</a>
-<a class="button button-quiet" href="https://wa.me/message/5VB7SV74VVEKE1" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
-<p class="pl-trial">Sem cartão. Já tem conta? <a href="https://painellog.gomesiadigital.com">Entrar no PainelLog</a> <a href="/painellog/termos">Termos do teste</a></p>
+<section style="padding-top:20px" aria-labelledby="pl-func-t">
+<div class="pl-wrap">
+<div class="pl-sec-cab" data-revela><span class="pl-sec-num">03</span><span class="pl-sec-rot">Funcionalidades</span></div>
+<h2 id="pl-func-t" data-revela>Feito para quem <em>gere um armazém.</em></h2>
+<div class="pl-funcs">
+<div class="pl-func" data-revela><span class="n">a.</span><div><h3>Pesquisa ao vivo</h3><p>Encontre um material enquanto escreve, com a quantidade à vista.</p></div><span class="seta" aria-hidden="true">→</span></div>
+<div class="pl-func" data-revela><span class="n">b.</span><div><h3>Localização por pavilhão, zona, corredor e posição</h3><p>Cada material tem o seu lugar registado, para deixar de o procurar.</p></div><span class="seta" aria-hidden="true">→</span></div>
+<div class="pl-func" data-revela><span class="n">c.</span><div><h3>Movimentar: entradas e saídas</h3><p>Registe o que entra e o que sai em poucos toques. O histórico fica guardado.</p></div><span class="seta" aria-hidden="true">→</span></div>
+<div class="pl-func" data-revela><span class="n">d.</span><div><h3>Reservas</h3><p>Material reservado fica assinalado, para toda a equipa saber o que está disponível.</p></div><span class="seta" aria-hidden="true">→</span></div>
+<div class="pl-func" data-revela><span class="n">e.</span><div><h3>Exportação em Excel</h3><p>Os seus dados são seus: pode exportar o stock em Excel, mesmo no modo só de leitura.</p></div><span class="seta" aria-hidden="true">→</span></div>
 </div>
-<p class="pl-credit">Criado pela Gomes IA Digital</p>
+</div>
 </section>
+
+<section style="padding-top:20px" aria-labelledby="pl-comecar-t">
+<div class="pl-wrap">
+<div class="pl-sec-cab" data-revela><span class="pl-sec-num">04</span><span class="pl-sec-rot">Como começar</span></div>
+<h2 id="pl-comecar-t" data-revela>30 dias grátis, <em>sem cartão.</em></h2>
+<div class="pl-comecar-grid">
+<div class="pl-cartao"><span class="n">1</span><h3>Crie a conta</h3><p>O registo é aberto em <a href="https://painellog.gomesiadigital.com">painellog.gomesiadigital.com</a>. Sem cartão e sem código de convite.</p></div>
+<div class="pl-cartao"><span class="n">2</span><h3>Use durante 30 dias</h3><p>Teste o PainelLog gratuitamente durante 30 dias. Nos dias 25 a 30, um aviso discreto na app mostra os dias que faltam.</p></div>
+<div class="pl-cartao"><span class="n">3</span><h3>No dia 31, só leitura</h3><p>A conta passa a modo só de leitura. Nenhum dado é apagado: continua a consultar o stock e a exportar tudo em Excel.</p></div>
+<div class="pl-cartao"><span class="n">4</span><h3>Ative um plano</h3><p>Para voltar a registar movimentos ou alterações, contacte-nos por <a href="mailto:sjgomesarouca@gmail.com">sjgomesarouca@gmail.com</a>.</p></div>
+</div>
+<p class="pl-nota">As contas fundadoras mantêm acesso permanente. Os convites de equipa continuam ativos para convidar colegas para a mesma empresa. <a href="/painellog/termos">Termos do teste</a></p>
+</div>
+</section>
+
+<section class="pl-fecho" aria-labelledby="pl-fecho-t">
+<div class="pl-wrap">
+<div class="pl-sec-cab" data-revela><span class="pl-sec-num">05</span><span class="pl-sec-rot">O próximo passo</span></div>
+<h2 id="pl-fecho-t" data-revela>Veja o seu stock <em>organizado.</em></h2>
+<p class="pl-sec-sub" data-revela>Experimente o PainelLog no seu armazém durante 30 dias, sem cartão. Se tiver dúvidas, fale connosco.</p>
+<div class="pl-cta" data-revela>
+<a class="pl-btn lima" href="https://painellog.gomesiadigital.com">Teste grátis <span class="arr" aria-hidden="true">→</span></a>
+<a class="pl-btn quiet-claro" href="https://wa.me/message/5VB7SV74VVEKE1" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
+<span class="pl-gratis">30 dias grátis, sem cartão</span>
+</div>
+<p class="pl-secundario">Já tem conta? <a href="https://painellog.gomesiadigital.com">Entrar no PainelLog</a></p>
+<div class="pl-rodape">
+<span><b>PainelLog</b> · Criado pela Gomes IA Digital</span>
+<nav aria-label="PainelLog: termos e privacidade"><a href="/painellog/termos">Termos do teste</a><a href="/politica-privacidade">Política de privacidade</a></nav>
+</div>
+</div>
+</section>
+
+</div>
 
 <section class="idea-band" aria-labelledby="ideia-app">
 <div class="idea-band-inner">
@@ -326,5 +390,9 @@ if (location.hostname.endsWith('github.io')) {
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "bf7138fab5d1450e9c8d835a33099160"}'></script>
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/vendor/lenis.min.js"></script>
+<script defer src="assets/painellog/painellog.js"></script>
 </body>
 </html>

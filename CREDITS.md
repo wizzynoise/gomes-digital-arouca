@@ -53,3 +53,13 @@ Files live in `assets/demos/`. The newer photographs use a full WebP and an 800p
 ## AI tool marks
 
 The small monochrome marks for ChatGPT (OpenAI), Claude, Gemini, Perplexity, Mistral AI and Meta AI in the home page strip are taken from [Simple Icons](https://simpleicons.org/) (CC0 1.0). Copilot and Midjourney appear as text because Simple Icons has no mark for them. All names and marks belong to their owners. The site states that there is no official partnership.
+
+## Bibliotecas de animação (página /painellog)
+
+Servidas localmente a partir de `assets/vendor/`, sem CDN.
+
+| Ficheiro | Biblioteca | Versão | Licença |
+| --- | --- | --- | --- |
+| `assets/vendor/gsap.min.js` | GSAP (GreenSock) | 3.15.1 | Standard "no charge" license: https://gsap.com/standard-license |
+| `assets/vendor/ScrollTrigger.min.js` | GSAP ScrollTrigger (GreenSock) | 3.15.1 | Standard "no charge" license: https://gsap.com/standard-license |
+| `assets/vendor/lenis.min.js` | Lenis (darkroom.engineering) | 1.3.32 | MIT, texto em `assets/vendor/lenis-LICENSE.txt` |
