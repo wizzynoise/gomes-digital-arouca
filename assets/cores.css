@@ -1,15 +1,15 @@
 /* Nova paleta Gomes IA Digital (26/12/2026). Carregado depois de home.css em todas as páginas exceto /painellog.
-   Azul-noite #0B1E3A, verde #1B9A7A (decorativo), verde de texto #15755D (verde escurecido para contraste AA), verde-menta #4ED0A6, creme #F7F3EB. */
-:root { --ink: #0b1e3a; --muted: #4b5870; --cream: #f7f3eb; --line: #dde1e6; --lime: #4ed0a6; --lime-ink: #15755d; --accent: #15755d; }
+   v2 (26/12/2026, 23:01): um só verde, o verde-menta #4ED0A6. Azul-noite #0B1E3A, creme #F7F3EB, branco e neutros azul-acinzentados. */
+:root { --ink: #0b1e3a; --muted: #4b5870; --cream: #f7f3eb; --line: #dde1e6; --lime: #4ed0a6; --lime-ink: #0b1e3a; --accent: #0b1e3a; }
 .nav-links > a:not(.nav-cta) { color: #3b4a63; }
 .eyebrow { color: #3b4a63; }
-.eyebrow-dot { background: #1b9a7a; }
-.hero-art { background: #d3efe8; }
+.eyebrow-dot { background: #4ed0a6; }
+.hero-art { background: #eef1f5; }
 .hero-art:before { border: 1px solid rgba(11, 30, 58, .16); }
 .art-orbit { border: 1px solid rgba(11, 30, 58, .19); }
 .art-card { box-shadow: 20px 24px 0 rgba(11, 30, 58, .08); }
 .art-card-top { color: #3b4a63; }
-.art-grid { background: repeating-linear-gradient(0deg, transparent 0 31px, #e7eeeb 32px); border-left: 1px solid #dde1e6; }
+.art-grid { background: repeating-linear-gradient(0deg, transparent 0 31px, #e9ecf0 32px); border-left: 1px solid #dde1e6; }
 .service-top { color: #3b4a63; }
 .service-card p { color: #1f2f4a; }
 .price-band .eyebrow { color: #d6e0ee; }
@@ -19,12 +19,12 @@
 .sector-card p { color: #1f2f4a; }
 .trust-list li { border: 1px solid rgba(11, 30, 58, .08); }
 .project-card { border: 1px solid rgba(11, 30, 58, .08); }
-.stage { background: #e6f3ee; }
+.stage { background: #eef1f5; }
 .shot { border: 1px solid rgba(11, 30, 58, .14); box-shadow: 0 14px 28px rgba(11, 30, 58, .12); }
-.about { background: #e9efe9; }
+.about { background: #eef1f5; }
 .portrait-note { color: #0b1e3a; }
 .process-step > span { color: #3b4a63; }
-.faq-contact { background: #dcf3ec; }
+.faq-contact { background: #eef1f5; }
 .faq-item { border-top: 1px solid rgba(11, 30, 58, .28); }
 .contact-form .eyebrow { color: #d6e0ee; }
 .contact-form label { color: #d6e0ee; }
@@ -44,7 +44,7 @@ footer { background: #0b1e3a; }
 .note-paper th, .note-paper td, .sheet th, .sheet td { border-bottom: 1px solid rgba(11, 30, 58, .12); }
 .steps li { border: 1px solid rgba(11, 30, 58, .14); }
 .piece { border: 1px solid rgba(11, 30, 58, .08); }
-.piece-a { background: #f1f6f1; }
+.piece-a { background: #f3f1ea; }
 .piece-copy > p { color: #1f2f4a; }
 .laptop { box-shadow: 0 16px 30px rgba(11, 30, 58, .12); }
 .phone { box-shadow: 0 14px 26px rgba(11, 30, 58, .22); }
@@ -56,8 +56,8 @@ footer { background: #0b1e3a; }
 .mock-url { background: #13294d; color: #d6e0ee; }
 .mock-live-badge { box-shadow: 0 4px 12px rgba(11, 30, 58, .16); }
 .work-card { border: 1px solid rgba(11, 30, 58, .08); }
-.work-stage { background: #e6f3ee; }
-.work-card[data-kind="app"] .work-stage { background: #dcf3ec; }
+.work-stage { background: #eef1f5; }
+.work-card[data-kind="app"] .work-stage { background: #eef1f5; }
 .badge { box-shadow: 0 4px 12px rgba(11, 30, 58, .08); }
 .browser-frame { box-shadow: 0 16px 32px rgba(11, 30, 58, .16); }
 .browser-dots i { background: #2c4468; }
@@ -79,7 +79,7 @@ footer { background: #0b1e3a; }
 }
 .sample-copy > p:not(.eyebrow) { color: #1f2f4a; }
 .sample-facts li { border: 1px solid rgba(11, 30, 58, .14); }
-.how-work { background: #e9efe9; }
+.how-work { background: #eef1f5; }
 .ai-strip-title { color: #3b4a63; }
 .ai-logos li { border: 1px solid rgba(11, 30, 58, .14); }
 .ia-rule p { color: #1f2f4a; }
@@ -89,5 +89,38 @@ footer { background: #0b1e3a; }
 .ia-tag { border: 1px solid rgba(11, 30, 58, .14); color: #3b4a63; }
 .ia-tools p { color: #1f2f4a; }
 .ia-cta p:not(.eyebrow) { color: #1f2f4a; }
-/* Palavras destacadas sobre fundo verde-menta: azul-noite (o verde de texto ficaria em 2,9:1). */
-.sample-copy h2 span, .ia-cta h2 span { color: var(--ink); }
+
+
+/* ---------- v2: um só verde ---------- */
+/* Palavras destacadas em títulos sobre fundo claro: azul-noite com marcador verde-menta discreto por trás. */
+.hero h1 span, .section-heading h2 span, .about-copy h2 span, .about-copy h1 span, .faq h2 span, .team-copy h2 span, .how-work h2 span, .ia-hero h1 span {
+  background: linear-gradient(transparent 70%, rgba(78, 208, 166, .55) 70%);
+  padding: 0 .04em;
+}
+/* Ligações e etiquetas que eram verde-escuro sobre fundo claro: azul-noite. */
+.trust-list a, .demo-more a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.project-type, .legal-date { color: var(--ink); }
+.mock-live-badge:before, .badge:before { background: var(--ink); }
+/* Botões do WhatsApp: azul-noite com texto creme; o ícone mantém-se. */
+.button-wa, .footer-wa, .wa-float { background: var(--ink); color: var(--cream); }
+.footer-wa { color: var(--cream) !important; border: 1px solid rgba(247, 243, 235, .35); }
+.button-wa:hover, .footer-wa:hover { background: #13294d; }
+/* Fundos areia, azul-claro e laranjas decorativos alinhados com neutros e creme. */
+.service-card.cream, .sector-card.sand, .offer-item.sand, .piece-b, .work-card[data-kind="conceito"] .work-stage, .ia-card.c1, .ia-card.c4 { background: #efeae0; }
+.service-card.blue, .sector-card.blue, .offer-item.blue, .badge-conceito, .ia-rule, .ia-card.c3, .ia-card.c6 { background: #e6ebf2; }
+.piece-c { background: #f3f1ea; }
+.period { color: var(--ink); }
+.mini-dot, .art-line.short, .badge-dev:before, .browser-dots i:nth-child(1) { background: #8a94a6; }
+.browser-dots i:nth-child(3) { background: #c9d3e0; }
+.about-portrait { background: #e6ebf2; }
+
+/* ---------- Logótipo novo (Drive, 26/12/2026) ---------- */
+.brand-logo { display: block; width: auto; height: 46px; }
+.footer-brand .brand-logo { height: 54px; }
+.footer-logo { background: transparent; padding: 0; width: 250px; }
+.footer-logo img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) {
+  .brand-logo { height: 38px; }
+  .footer-brand .brand-logo { height: 46px; }
+  .footer-logo { width: 170px; padding: 0; }
+}
