@@ -280,3 +280,44 @@ html:not(.js) .pl-passo{opacity:1}
   .pl-passo:last-child{margin-bottom:0}
   .pl-passos{padding-bottom:0}
 }
+/* /painellog: identidade PainelLog (27/12/2026). Cobre #D97A26 e grafite #1D2125, coerentes com a app publicada.
+   Só esta página: o cabeçalho e o rodapé da Gomes IA Digital mantêm a paleta do site (cores.css). */
+.pl{--pl-cobre:#d97a26;--pl-cobre-texto:#8a4413;--pl-cobre-claro:#ee9a44;--pl-grafite:#1d2125;--pl-grafite2:#2b3138;--pl-fundo:#f7f5f2;--ink:#1d2125;--muted:#565e68;--cream:#f7f5f2;--paper:#ffffff;--lime:#d97a26;--accent:#8a4413;--pl-petroleo:#1d2125;--pl-petroleo2:#2b3138;--pl-linha:rgba(29,33,37,.16);--pl-creme2:#efebe4}
+.pl{color:var(--ink)}
+.pl-marca{padding-top:26px}
+.pl-marca img{display:block;width:210px;height:auto}
+@media(max-width:640px){.pl-marca{padding-top:18px}.pl-marca img{width:160px}}
+.pl-hero{padding-top:26px}
+.pl a.pl-btn{background:var(--pl-grafite);color:var(--pl-fundo)}
+.pl a.pl-btn.quiet{background:transparent;color:var(--pl-grafite)}
+.pl-btn:hover{background:var(--pl-grafite2)}
+.pl a.pl-btn.lima,.pl-btn.lima{background:var(--pl-cobre);color:var(--pl-grafite)}
+.pl-btn.lima:hover{background:#e68a36}
+.pl-btn.quiet{border-color:rgba(29,33,37,.4)}
+.pl-eyebrow::before{background:var(--pl-cobre);box-shadow:0 0 0 0 rgba(217,122,38,.5)}
+@keyframes pl-pulso{70%{box-shadow:0 0 0 10px rgba(217,122,38,0)}100%{box-shadow:0 0 0 0 rgba(217,122,38,0)}}
+.pl-hero h1 em,.pl h2 em{color:var(--pl-cobre-texto)}
+.pl-p3{background:linear-gradient(120deg,#2b3138,#1d2125);color:var(--pl-cobre-claro)}
+.pl-p4{background:linear-gradient(120deg,#d6d9dd,#b9bec5);color:#2b3138}
+.pl-selo{background:var(--pl-cobre);color:var(--pl-grafite)}
+.pl-antes,.pl-fecho,.pl-faixa{background:var(--pl-grafite)}
+.pl-antes h2 em,.pl-antes .pl-sec-num,.pl-faixa b,.pl-fecho h2 em,.pl-fecho .pl-sec-num,.pl-fecho .pl-gratis{color:var(--pl-cobre-claro)}
+.pl-folha th{background:#f3e3d2}
+.pl-tel{background:#14171a}
+.pl-ecra{background:var(--pl-fundo)}
+.pl-ecra-topo .app i{display:none}
+.pl-app-icone{width:20px;height:20px;border-radius:6px;display:block}
+.pl-contador .mais{background:var(--pl-cobre);color:var(--pl-grafite)}
+.pl-tipo span.on{background:var(--pl-grafite);color:var(--pl-fundo)}
+.pl-confirmar{background:var(--pl-cobre);color:var(--pl-grafite)}
+.pl-feito{background:#f6e6d6}
+.pl-feito .certo{background:var(--pl-cobre-texto)}
+.pl-reserva .estado{background:#f6e6d6;color:var(--pl-grafite)}
+.pl-resultado.destaca{outline-color:var(--pl-cobre)}
+.pl-pontos i.ativo{background:var(--pl-cobre)}
+.pl-rodape-marca{display:inline-flex;align-items:center;gap:10px}
+.pl-rodape-marca img{width:30px;height:30px;border-radius:8px}
+.pl .button-mail-inline{background:var(--pl-grafite);color:var(--pl-fundo)}
+/* Botão principal do hero: cobre, como o botão principal da app. */
+.pl-hero .pl-cta a.pl-btn:not(.quiet){background:var(--pl-cobre);color:var(--pl-grafite)}
+.pl-hero .pl-cta a.pl-btn:not(.quiet):hover{background:#e68a36}
