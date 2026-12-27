@@ -12,7 +12,7 @@ if (location.hostname.endsWith('github.io')) {
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f4eb">
+<meta name="theme-color" content="#f7f3eb">
 <title>Foto para Excel — Gomes IA Digital</title>
 <meta name="description" content="Simulação com dados fictícios: um exemplo de uma automatização que fazemos à medida. Uma foto de fatura ou de lista de material passa a tabela e descarrega em Excel. Nada é guardado.">
 <meta name="robots" content="index,follow">
@@ -33,6 +33,7 @@ if (location.hostname.endsWith('github.io')) {
 <link rel="icon" href="/assets/marca/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/marca/apple-touch-icon-180.png">
 <link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/cores.css">
 <style>
 .tool { width: min(1160px, calc(100% - 32px)); margin: 28px auto 72px; }
 .tool .sim-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 14px; font-size: 15px; font-weight: 700; line-height: 1.45; color: var(--ink); }
@@ -106,6 +107,18 @@ if (location.hostname.endsWith('github.io')) {
   footer { grid-template-columns: minmax(0, 1fr); }
   .footer-logo { justify-self: end; }
 }
+
+/* Foto para Excel nas cores v2 (27/12/2026): só o aspeto; textos e funcionamento iguais. */
+.tool .lead, .fine { color: #4b5870; }
+.sample, .upload { border-color: #0b1e3a; background: #fffef9; color: #0b1e3a; }
+.sample[aria-pressed="true"] { background: #4ed0a6; }
+.sample svg, .doc-preview svg { box-shadow: 0 8px 16px rgba(11, 30, 58, .14); }
+.stage-box { border-color: rgba(11, 30, 58, .12); }
+.doc-preview img { border-color: rgba(11, 30, 58, .12); }
+.scan { background: linear-gradient(transparent, rgba(78, 208, 166, .55), transparent); }
+.result th, .result td { border-bottom-color: rgba(11, 30, 58, .12); }
+.result tr.total td { background: #4ed0a6; }
+.table-wrap { border-color: rgba(11, 30, 58, .12); }
 </style>
 <script type="application/ld+json">
 {
@@ -186,7 +199,7 @@ if (location.hostname.endsWith('github.io')) {
 <text x="18" y="130" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">Lixa grão 120</text><text x="248" y="130" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">10 × 1,40 €</text>
 <text x="18" y="152" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">Rolo e fita de pintor</text><text x="250" y="152" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">4 + 6</text>
 <text x="18" y="174" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">Massa de reparação</text><text x="250" y="174" fill="#1c1916" font-family="Arial, sans-serif" font-size="13">3 × 4,50 €</text>
-<rect x="18" y="190" width="118" height="26" fill="#c7f36a"/>
+<rect x="18" y="190" width="118" height="26" fill="#4ed0a6"/>
 <text x="28" y="208" fill="#102a2b" font-family="Arial, sans-serif" font-size="13" font-weight="700">Total 103,90 €</text>
 </svg>
 <b>Fatura</b>
