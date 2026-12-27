@@ -97,6 +97,11 @@ if (location.hostname.endsWith('github.io')) {
 .footer-social { gap: 4px 18px; }
 .footer-social a { gap: 8px; color: #f7f3eb; }
 .footer-social svg { width: 20px; height: 20px; flex: none; }
+/* Cabeçalho apertado entre 901 e 1100 px com o link PainelLog (#49). */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-links { gap: 12px; }
+  .nav-social a { width: 40px; }
+}
 </style>
 <script type="application/ld+json">
 {
