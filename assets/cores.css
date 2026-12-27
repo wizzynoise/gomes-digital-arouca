@@ -124,3 +124,18 @@ footer { background: #0b1e3a; }
   .footer-brand .brand-logo { height: 46px; }
   .footer-logo { width: 170px; padding: 0; }
 }
+
+/* ---------- Botão «Contactar por email» (27/12/2026): mesmo estilo dos botões do WhatsApp ---------- */
+.button-mail { gap: 10px; }
+.button-mail svg, .footer-mail svg { width: 18px; height: 18px; flex: none; }
+.contact-form .button-mail { align-self: start; margin: 0 0 8px; }
+/* Variante clara para fundos azul-noite (rodapé, contactos, faixa de Trabalhos): creme com texto azul-noite. */
+.button-mail-claro, .button-mail-claro:hover { background: var(--cream); color: var(--ink); }
+.button-mail-claro:hover { background: #ffffff; }
+.footer-mail { font-size: 16px; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; max-width: 100%; padding: 10px 16px; border-radius: 999px; background: var(--cream); color: var(--ink) !important; text-decoration: none; text-align: center; line-height: 1.3; white-space: normal; font-weight: 800; }
+.footer-mail:hover { background: #ffffff; }
+/* Botão dentro de frases (Política de privacidade e Termos). */
+.button-mail-inline { min-height: 40px; padding: 8px 14px; margin: 4px 2px; vertical-align: middle; line-height: 1.3; }
+.legal p a.button-mail, .legal p a.button-mail:visited { color: var(--cream); text-decoration: none; }
+.legal p .button-mail + a { margin-left: 4px; }
+.showcase-ask .mail-line { margin-bottom: 10px; }
