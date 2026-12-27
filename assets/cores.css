@@ -158,3 +158,8 @@ footer { background: #0b1e3a; }
   .nav-social a { width: 40px; }
 }
 .form-success a.button-mail, .form-success a.button-mail:visited { color: var(--ink); text-decoration: none; }
+/* Telemóvel: o botão «Contactar por email» é mais largo do que o antigo endereço; o logótipo do rodapé passa para baixo, à direita, para não ficar por cima do botão. */
+@media (max-width: 600px) {
+  footer { grid-template-columns: minmax(0, 1fr); }
+  .footer-logo { justify-self: end; }
+}

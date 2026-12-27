@@ -102,6 +102,10 @@ if (location.hostname.endsWith('github.io')) {
   .nav-links { gap: 12px; }
   .nav-social a { width: 40px; }
 }
+@media (max-width: 600px) {
+  footer { grid-template-columns: minmax(0, 1fr); }
+  .footer-logo { justify-self: end; }
+}
 </style>
 <script type="application/ld+json">
 {
