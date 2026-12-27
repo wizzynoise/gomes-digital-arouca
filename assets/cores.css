@@ -139,3 +139,16 @@ footer { background: #0b1e3a; }
 .legal p a.button-mail, .legal p a.button-mail:visited { color: var(--cream); text-decoration: none; }
 .legal p .button-mail + a { margin-left: 4px; }
 .showcase-ask .mail-line { margin-bottom: 10px; }
+/* ---------- Redes sociais em destaque (27/12/2026) ---------- */
+.nav-social { display: inline-flex; align-items: center; gap: 2px; }
+.nav-social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--ink); text-decoration: none; }
+.nav-social a:hover { background: #e6ebf2; }
+.nav-social svg { width: 22px; height: 22px; }
+@media (max-width: 900px) {
+  .nav-social { justify-content: center; gap: 12px; margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+}
+.footer-follow { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 4px; }
+.footer-follow-title { margin: 0; color: var(--cream); font-size: 12px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.footer-social { gap: 4px 18px; }
+.footer-social a { gap: 8px; color: var(--cream); }
+.footer-social svg { width: 20px; height: 20px; flex: none; }
