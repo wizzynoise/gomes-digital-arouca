@@ -157,3 +157,4 @@ footer { background: #0b1e3a; }
   .nav-links { gap: 12px; }
   .nav-social a { width: 40px; }
 }
+.form-success a.button-mail, .form-success a.button-mail:visited { color: var(--ink); text-decoration: none; }
