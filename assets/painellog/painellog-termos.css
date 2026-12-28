@@ -1,0 +1,7 @@
+/* /painellog/termos: identidade PainelLog (27/12/2026). Cobre #D97A26 e grafite #1D2125 só no conteúdo.
+   O cabeçalho e o rodapé da Gomes IA Digital mantêm a paleta do site. */
+.terms .eyebrow { color: #8a4413; }
+.terms .eyebrow-dot { background: #d97a26; }
+.terms h1, .terms .prose h2 { color: #1d2125; }
+.terms .prose a:not(.button) { color: #8a4413; text-decoration-color: #d97a26; }
+.terms .prose a.button-mail, .terms .prose a.button-mail:visited { background: #1d2125; color: #f7f5f2; }
