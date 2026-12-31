@@ -43,16 +43,10 @@
     });
   }
 
-  if (!reduce && 'IntersectionObserver' in window) {
-    var reveal = document.querySelectorAll('.work-card, .sector-card, .offer-item');
-    reveal.forEach(function (el) { el.classList.add('will-reveal'); });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) entry.target.classList.add('is-shown');
-      });
-    }, { threshold: 0.12 });
-    reveal.forEach(function (el) { io.observe(el); });
-  }
+  // Cartões sempre visíveis por defeito (sem risco de ficarem presos em opacity: 0).
+  document.querySelectorAll('.work-card, .sector-card, .offer-item').forEach(function (el) {
+    el.classList.add('is-shown');
+  });
 
   var visual = document.querySelector('.hero-visual');
   var tilt = document.querySelector('.hero-tilt');
