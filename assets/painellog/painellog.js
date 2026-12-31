@@ -65,10 +65,10 @@
     gsap.ticker.lagSmoothing(0);
   }
 
-  /* entrada do hero */
-  gsap.from(".pl-hero h1 .linha > span", { yPercent: 115, duration: 1.05, stagger: 0.14, ease: "power4.out", delay: 0.1 });
-  gsap.from(".pl-painel", { y: -90, opacity: 0, rotation: 0, duration: 1, stagger: 0.13, ease: "back.out(1.4)", delay: 0.35, clearProps: "opacity" });
-  gsap.from(".pl-cartao-flutua, .pl-selo", { scale: 0.6, opacity: 0, duration: 0.8, stagger: 0.15, ease: "back.out(2)", delay: 1, clearProps: "scale,opacity" });
+  /* realce suave do hero: título e cartões visíveis de imediato, sem ocultar nem atrasar a leitura */
+  gsap.from(".pl-hero h1 .linha > span", { y: 8, duration: 0.55, stagger: 0.07, ease: "power2.out", clearProps: "transform" });
+  gsap.from(".pl-painel", { y: -14, duration: 0.7, stagger: 0.09, ease: "power2.out", clearProps: "transform" });
+  gsap.from(".pl-cartao-flutua, .pl-selo", { scale: 0.94, duration: 0.6, stagger: 0.1, ease: "power2.out", clearProps: "transform" });
 
   if (conta) {
     var o = { v: 0 };
@@ -94,11 +94,12 @@
   gsap.to(".pl-cena", { y: 70, ease: "none", scrollTrigger: { trigger: ".pl-hero", start: "top top", end: "bottom top", scrub: true } });
 
   gsap.utils.toArray("[data-revela]").forEach(function (el) {
-    gsap.from(el, { y: 44, opacity: 0, duration: 0.95, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } });
+    if (el.closest(".pl-hero")) return;
+    gsap.from(el, { y: 18, duration: 0.65, ease: "power2.out", clearProps: "transform", scrollTrigger: { trigger: el, start: "top 88%" } });
   });
 
   gsap.utils.toArray("[data-papel]").forEach(function (el, i) {
-    gsap.from(el, { y: 90, opacity: 0, rotation: +el.dataset.papel * 2.4, duration: 1.05, delay: i * 0.16, ease: "power3.out",
+    gsap.from(el, { y: 24, rotation: +el.dataset.papel * 2.4, duration: 0.75, delay: i * 0.1, ease: "power2.out", clearProps: "transform",
       scrollTrigger: { trigger: ".pl-papelada", start: "top 78%" } });
     gsap.to(el, { y: "+=" + (7 + i * 3), duration: 2.6 + i * 0.5, yoyo: true, repeat: -1, ease: "sine.inOut", delay: 1.2 + i * 0.3 });
   });
@@ -111,11 +112,11 @@
       onEnterBack: function () { mostrar(+passo.dataset.passo); }
     });
   });
-  gsap.from("#telemovel", { y: 70, rotation: -3, opacity: 0, duration: 1.05, ease: "power3.out",
+  gsap.from("#telemovel", { y: 20, rotation: -2, duration: 0.75, ease: "power2.out", clearProps: "transform",
     scrollTrigger: { trigger: ".pl-app-grid", start: "top 75%" } });
   gsap.to("#telemovel", { rotation: 1.6, ease: "none",
     scrollTrigger: { trigger: ".pl-app-grid", start: "top bottom", end: "bottom top", scrub: 1.2 } });
 
-  gsap.from(".pl-cartao", { y: 60, opacity: 0, duration: 0.9, stagger: 0.14, ease: "power3.out",
+  gsap.from(".pl-cartao", { y: 18, duration: 0.65, stagger: 0.1, ease: "power2.out", clearProps: "transform",
     scrollTrigger: { trigger: ".pl-comecar-grid", start: "top 82%" } });
 })();

@@ -931,7 +931,7 @@ body { overflow-x: clip; }
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #0b0d18;
+  background: var(--cream);
 }
 .mock-screen img, .browser-screen img, .phone-screen img {
   width: 100%;
@@ -1182,21 +1182,14 @@ body { overflow-x: clip; }
     transform: none;
     transition: opacity .6s ease, transform .6s ease;
   }
-  html.motion .mock-shot-static { visibility: hidden; }
-  html.motion .mock-layers { display: block; position: absolute; inset: 0; }
-  html.motion .mock-layer {
-    position: absolute;
-    inset: 0;
-    opacity: 0;
-    background: url("shots/sjgomes-hero-desktop.webp") top center / cover no-repeat;
-    animation: mock-assemble 8.5s ease-in-out both infinite;
-  }
-  html.motion .layer-nav { clip-path: inset(0 0 89% 0); animation-delay: .4s; }
-  html.motion .layer-photo { clip-path: inset(11% 0 32% 0); animation-delay: .95s; }
-  html.motion .layer-copy { clip-path: inset(68% 0 0 0); animation-delay: 1.5s; }
-  html.motion .mock-chrome { opacity: 0; animation: mock-assemble 8.5s ease-in-out both infinite; }
-  html.motion .mock-live-badge { opacity: 0; animation: mock-badge 8.5s ease-in-out both infinite; }
-  html.motion .mock-phone { opacity: 0; animation: mock-phone 8.5s ease-in-out both infinite; }
+  /* Hero visível de imediato: sem ocultar a imagem nem o cabeçalho do mockup; apenas realce suave no selo «No ar». */
+  html.motion .mock-shot-static { visibility: visible; opacity: 1; }
+  html.motion .mock-layers { display: none; }
+  html.motion .mock-live-badge { opacity: 1; animation: mock-badge-pulse 4.5s ease-in-out infinite; }
+}
+@keyframes mock-badge-pulse {
+  0%, 100% { box-shadow: 0 4px 12px rgba(16, 42, 43, .16); }
+  50% { box-shadow: 0 0 0 8px rgba(78, 208, 166, .32); }
 }
 @keyframes mock-assemble {
   0%, 4% { opacity: 0; transform: translateY(10px); }
